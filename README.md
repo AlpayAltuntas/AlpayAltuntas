@@ -72,11 +72,16 @@ An AI-powered coding assistant — bringing AI/ML into the everyday developer wo
 
 ### 🧩 [neetcode-submissions](https://github.com/AlpayAltuntas/neetcode-submissions)
 Worked solutions to the NeetCode / LeetCode roadmap — data-structures & algorithms practice, organized problem by problem.
+
+### 🔒 [effectiveC](https://github.com/AlpayAltuntas/effectiveC)
+Practice code for *Effective C* (2nd ed.), focused on secure C and memory-safety bugs.
 ## 🌱 Currently Exploring
 
+- **Secure C**: working through *Effective C* (Seacord) with CERT C in mind: memory bugs, undefined behavior, fuzzing, MISRA C. Progress: [effectiveC](https://github.com/AlpayAltuntas/effectiveC)
+- **Embedded & safety-critical security**: microcontrollers, RTOS, CAN / ARINC 429 data buses, airworthiness security standards (DO-326A / ED-202A)
+- **CISSP**: working toward the ISC2 certification
 - Integrating **AI/ML capabilities** into full-stack applications
-- **Decentralized technologies** — Nostr and open protocols
-- Growing my **open-source footprint**
+- **Decentralized technologies**: Nostr and open protocols
 
 ## 🤝 Let's build something
 
@@ -85,6 +90,7 @@ I'm open to collaborating on:
 - **Decentralized applications**
 - **Scalable system design**
 - **AI-powered products**
+- **Secure embedded / safety-critical systems**
 
 If you're working on something in that space, my inbox and DMs are open.
 
