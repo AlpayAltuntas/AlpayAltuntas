@@ -25,11 +25,11 @@ My focus is the part that matters *after* launch: security, performance, and lon
 
 <p>
   <img alt="C" height="26" src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img alt="Perl" height="26" src="https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white" />
   <img alt="Java" height="26" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img alt="Python" height="26" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img alt="TypeScript" height="26" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img alt="JavaScript" height="26" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="Perl" height="26" src="https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white" />
 </p>
 
 **Frontend**
