@@ -81,7 +81,6 @@ Practice code for *Effective C* (2nd ed.), focused on secure C and memory-safety
 - **Embedded & safety-critical security**: microcontrollers, RTOS, CAN / ARINC 429 data buses, airworthiness security standards (DO-326A / ED-202A)
 - **CISSP**: working toward the ISC2 certification
 - Integrating **AI/ML capabilities** into full-stack applications
-- **Decentralized technologies**: Nostr and open protocols
 
 ## 🤝 Let's build something
 
